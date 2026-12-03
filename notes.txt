@@ -1,0 +1,14 @@
+Docker packs our app together with everything it needs 
+That box runs exactly same of any computer
+
+
+DOCKERFILE -------> IMAGE -------> CONTAINER
+(RECIP)             (PACKED        (tiffin opened
+                     TIFFIN)           for eating)
+                   
+API BOX -------> TALKS TO --------> POSTGRE SQL BOX
+
+DOCKERFILE = THE RECIPE -> THE STEPS TO BUILD BOX
+IMAGE = THE PACKED TIFFIN -> THE BOX READY WITH EVERYTHING INISDE
+CONTAINER = TIFFIN OPENED AND EATEN -> THE BOX IS RUNNING
+
